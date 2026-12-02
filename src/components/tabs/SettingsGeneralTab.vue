@@ -22,6 +22,9 @@
 				<v-col cols="12">
 					<settings-webcam-panel></settings-webcam-panel>
 				</v-col>
+				<v-col cols="12">
+					<settings-webcam-app-panel></settings-webcam-app-panel>
+				</v-col>
 			</v-row>
 		</v-col>
 	</v-row>

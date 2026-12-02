@@ -57,6 +57,10 @@ export default {
 			flip: 'none'
 		},
 
+		webcamApp: {
+			enabled: true								// show "Webcam APP" (USB cameras of this computer) in the menu
+		},
+
 		enabledPlugins: ['Height Map', 'G-Code Viewer'],
 		plugins: {},									    // Third-party values
 		legacyMode: false

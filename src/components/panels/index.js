@@ -21,10 +21,12 @@ import SettingsListItemsPanel from './SettingsListItemsPanel.vue'
 import SettingsMachinePanel from './SettingsMachinePanel.vue'
 import SettingsNotificationsPanel from './SettingsNotificationsPanel.vue'
 import SettingsWebcamPanel from './SettingsWebcamPanel.vue'
+import SettingsWebcamAppPanel from './SettingsWebcamAppPanel.vue'
 import SpeedFactorPanel from './SpeedFactorPanel.vue'
 import StatusPanel from './StatusPanel.vue'
 import ToolsPanel from './ToolsPanel.vue'
 import WebcamPanel from './WebcamPanel.vue'
+import WebcamAppPanel from './WebcamAppPanel.vue'
 import ZBabystepPanel from './ZBabystepPanel.vue'
 import FFFContainerPanel from './FFFContainerPanel.vue'
 import FFFDashboardPanel from './FFFDashboardPanel.vue'
@@ -65,10 +67,12 @@ Vue.component('settings-machine-panel', SettingsMachinePanel)
 Vue.component('settings-list-items-panel', SettingsListItemsPanel)
 Vue.component('settings-notifications-panel', SettingsNotificationsPanel)
 Vue.component('settings-webcam-panel', SettingsWebcamPanel)
+Vue.component('settings-webcam-app-panel', SettingsWebcamAppPanel)
 Vue.component('status-panel', StatusPanel)
 Vue.component('speed-factor-panel', SpeedFactorPanel)
 Vue.component('tools-panel', ToolsPanel)
 Vue.component('webcam-panel', WebcamPanel)
+Vue.component('webcam-app-panel', WebcamAppPanel)
 Vue.component('z-babystep-panel', ZBabystepPanel)
 Vue.component('cnc-axes-position', CNCAxesPosition)
 Vue.component('fff-container-panel', FFFContainerPanel)

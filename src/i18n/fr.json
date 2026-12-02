@@ -410,6 +410,7 @@
       "caption":"G-Code Actuel",
       "status":"Status",
       "webcam":"Webcam",
+      "webcamApp":"Webcam APP",
       "visualizer":"Visualiser"
     },
     "files":{
@@ -705,6 +706,11 @@
       "notificationErrorsPersistent":"Ne pas fermer les messages d'erreur automatiquement",
       "notificationTimeout":"Délais d'affichage des notifications par défaut ({0})"
     },
+    "settingsWebcamApp":{
+      "caption":"Webcam APP",
+      "enabled":"Afficher Webcam APP dans le menu",
+      "hint":"Affiche les caméras USB et intégrées de l'ordinateur qui consulte ce tableau de bord"
+    },
     "settingsWebcam":{
       "caption":"Webcam",
       "webcamURL":"Webcam URL (optionnel)",
@@ -770,6 +776,57 @@
     "webcam":{
       "caption":"Surveillance Webcam",
       "alt":"(webcam image)"
+    },
+    "webcamApp":{
+      "caption":"Webcam APP",
+      "addCamera":"Ajouter une caméra",
+      "removeCamera":"Retirer cette vue",
+      "selectCamera":"Choisir une caméra",
+      "selectCameraHint":"Choisissez une caméra dans la liste ci-dessus",
+      "noCameras":"Aucune caméra détectée",
+      "noCamerasHint":"Aucune caméra trouvée sur cet ordinateur. Branchez une caméra USB, elle apparaîtra automatiquement.",
+      "camerasDetected":"Aucune caméra détectée | 1 caméra détectée | {0} caméras détectées",
+      "refresh":"Rechercher les caméras",
+      "layoutAuto":"Disposition automatique",
+      "layoutHorizontal":"Côte à côte",
+      "layoutVertical":"Empilées",
+      "layoutGrid":"Grille",
+      "showStats":"Afficher les FPS",
+      "options":"Options de la caméra",
+      "resolution":"Résolution",
+      "resolutionAuto":"Par défaut de la caméra",
+      "rotation":"Rotation",
+      "flip":"Retourner",
+      "snapshot":"Enregistrer une capture",
+      "fullscreen":"Plein écran",
+      "starting":"Démarrage de la caméra...",
+      "retry":"Réessayer",
+      "disconnected":"Caméra déconnectée. Elle se reconnectera automatiquement une fois rebranchée.",
+      "dropped":"{0} perdues",
+      "smooth":"Fluide",
+      "lagging":"Saccadé",
+      "stalled":"Figé",
+      "permissionDenied":"L'accès à la caméra a été refusé. Cliquez sur l'icône caméra dans la barre d'adresse, autorisez la caméra pour ce site, puis réessayez.",
+      "errors":{
+        "denied":"L'accès à la caméra a été refusé par le navigateur ou le système. Sous Windows : Paramètres > Confidentialité et sécurité > Caméra ; sous macOS : Réglages Système > Confidentialité et sécurité > Caméra.",
+        "busy":"Cette caméra est déjà utilisée par un autre programme (Teams, Zoom, application Caméra...) ou le port USB manque de bande passante. Fermez l'autre programme ou choisissez une résolution plus basse.",
+        "notFound":"Cette caméra n'est pas branchée.",
+        "overconstrained":"Cette caméra ne prend pas en charge la résolution choisie.",
+        "unknown":"Impossible de démarrer la caméra."
+      },
+      "insecure":{
+        "title":"Le navigateur bloque les caméras sur cette adresse",
+        "explanation":"Les navigateurs n'autorisent les caméras que sur des adresses sécurisées (HTTPS). L'imprimante est accessible via une adresse HTTP simple, il faut donc l'autoriser une fois dans le navigateur de chaque ordinateur qui affiche les caméras.",
+        "address":"Adresse de ce tableau de bord :",
+        "copy":"Copier",
+        "copied":"Copié",
+        "chrome1":"Ouvrez <code>chrome://flags/#unsafely-treat-insecure-origin-as-secure</code> (Edge : <code>edge://flags/#unsafely-treat-insecure-origin-as-secure</code>) dans un nouvel onglet.",
+        "chrome2":"Collez l'adresse ci-dessus dans la zone de texte et réglez l'option sur « Enabled ».",
+        "chrome3":"Cliquez sur « Relaunch », revenez sur cette page et autorisez la caméra.",
+        "firefox1":"Ouvrez <code>about:config</code> et mettez <code>media.devices.insecure.enabled</code> et <code>media.getusermedia.insecure.enabled</code> à true.",
+        "firefox2":"Rechargez cette page et autorisez la caméra.",
+        "safari1":"Activez le menu Développement (Safari > Réglages > Avancées), puis choisissez Développement > WebRTC > Allow Media Capture on Insecure Sites et rechargez la page."
+      }
     }
   },
   "plugins":{

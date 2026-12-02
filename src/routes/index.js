@@ -17,6 +17,7 @@ import System from './Files/System.vue'
 
 import JobStatus from './Job/Status.vue'
 import Webcam from './Job/Webcam.vue'
+import WebcamApp from './Job/WebcamApp.vue'
 
 import General from './Settings/General.vue'
 import Machine from './Settings/Machine.vue'
@@ -209,6 +210,7 @@ Vue.use(JobsPollen)
 // Job
 Vue.use(JobStatus)
 Vue.use(Webcam)
+Vue.use(WebcamApp)
 
 // Settings
 Vue.use(General)

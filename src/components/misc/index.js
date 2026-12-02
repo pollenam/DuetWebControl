@@ -10,6 +10,7 @@ import PanelLink from './PanelLink.vue'
 import StatusLabel from './StatusLabel.vue'
 import StatusLabelPollen from './StatusLabelPollen.vue'
 import ThumbnailImg from './ThumbnailImg.vue'
+import CameraTile from './CameraTile.vue'
 
 Vue.component('directory-breadcrumbs', DirectoryBreadcrumbs)
 Vue.component('job-progress', JobProgress)
@@ -19,3 +20,4 @@ Vue.component('panel-link', PanelLink)
 Vue.component('status-label', StatusLabel)
 Vue.component('status-label-pollen', StatusLabelPollen)
 Vue.component('thumbnail-img', ThumbnailImg)
+Vue.component('camera-tile', CameraTile)

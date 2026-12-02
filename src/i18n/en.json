@@ -484,7 +484,8 @@
     "job":{
       "caption":"Job",
       "status":"Status (legacy)",
-      "webcam":"Webcam (legacy)"
+      "webcam":"Webcam (legacy)",
+      "webcamApp":"Webcam APP"
     },
     "files":{
       "caption":"Files (legacy)",
@@ -805,6 +806,11 @@
       "notificationErrorsPersistent":"Do not close error messages automatically",
       "notificationTimeout":"Default notification timeout ({0})"
     },
+    "settingsWebcamApp":{
+      "caption":"Webcam APP",
+      "enabled":"Show Webcam APP in the menu",
+      "hint":"Shows the USB and built-in cameras of the computer viewing this dashboard"
+    },
     "settingsWebcam":{
       "caption":"Webcam",
       "webcamURL":"Webcam URL (optional)",
@@ -885,6 +891,57 @@
     "webcam":{
       "caption":"Webcam Surveillance",
       "alt":"(webcam image)"
+    },
+    "webcamApp":{
+      "caption":"Webcam APP",
+      "addCamera":"Add camera",
+      "removeCamera":"Remove this view",
+      "selectCamera":"Select a camera",
+      "selectCameraHint":"Choose a camera from the list above",
+      "noCameras":"No camera detected",
+      "noCamerasHint":"No camera was found on this computer. Plug in a USB camera; it will appear automatically.",
+      "camerasDetected":"No camera detected | 1 camera detected | {0} cameras detected",
+      "refresh":"Search for cameras again",
+      "layoutAuto":"Automatic layout",
+      "layoutHorizontal":"Side by side",
+      "layoutVertical":"Stacked",
+      "layoutGrid":"Grid",
+      "showStats":"Show FPS",
+      "options":"Camera options",
+      "resolution":"Resolution",
+      "resolutionAuto":"Camera default",
+      "rotation":"Rotation",
+      "flip":"Flip",
+      "snapshot":"Save a snapshot",
+      "fullscreen":"Fullscreen",
+      "starting":"Starting camera...",
+      "retry":"Try again",
+      "disconnected":"Camera disconnected. It will reconnect automatically when plugged back in.",
+      "dropped":"{0} dropped",
+      "smooth":"Smooth",
+      "lagging":"Lagging",
+      "stalled":"Frozen",
+      "permissionDenied":"Camera access was refused. Click the camera icon in the browser address bar, allow the camera for this site, then try again.",
+      "errors":{
+        "denied":"Camera access was refused by the browser or the operating system. On Windows, check Settings > Privacy & security > Camera; on macOS, System Settings > Privacy & Security > Camera.",
+        "busy":"This camera is already used by another program (e.g. Teams, Zoom, Camera app) or the USB port does not have enough bandwidth. Close the other program or try a lower resolution.",
+        "notFound":"This camera is not connected.",
+        "overconstrained":"This camera does not support the selected resolution.",
+        "unknown":"The camera could not be started."
+      },
+      "insecure":{
+        "title":"The browser blocks cameras on this address",
+        "explanation":"Browsers only allow camera access on secure (HTTPS) addresses. The printer is reached through a plain HTTP address, so this has to be allowed once in the browser of each computer that shows the cameras.",
+        "address":"Address of this dashboard:",
+        "copy":"Copy",
+        "copied":"Copied",
+        "chrome1":"Open <code>chrome://flags/#unsafely-treat-insecure-origin-as-secure</code> (Edge: <code>edge://flags/#unsafely-treat-insecure-origin-as-secure</code>) in a new tab.",
+        "chrome2":"Paste the address above into the text box and set the option to \"Enabled\".",
+        "chrome3":"Click \"Relaunch\", then come back to this page and allow the camera when asked.",
+        "firefox1":"Open <code>about:config</code> and set both <code>media.devices.insecure.enabled</code> and <code>media.getusermedia.insecure.enabled</code> to true.",
+        "firefox2":"Reload this page and allow the camera when asked.",
+        "safari1":"Enable the Develop menu (Safari > Settings > Advanced), then choose Develop > WebRTC > Allow Media Capture on Insecure Sites and reload this page."
+      }
     }
   },
   "pluginPermissions":{
